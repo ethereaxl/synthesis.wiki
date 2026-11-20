@@ -10,7 +10,7 @@
    1. Запуск release-фазы
    2. `oscillator.stop()` через `release` секунд
 
-> **Замечание:** каждый голос — отдельный `OscillatorNode` + `GainNode`.
+> **Замечание:** каждый голос - отдельный `OscillatorNode` + `GainNode`.
 > При полифонии нужно ограничивать число голосов (voice stealing).
 
 <details>
